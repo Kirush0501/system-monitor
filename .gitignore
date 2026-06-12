@@ -1,0 +1,6 @@
+*.tmp
+*.log
+*.bak
+*.swp
+Thumbs.db
+desktop.ini
